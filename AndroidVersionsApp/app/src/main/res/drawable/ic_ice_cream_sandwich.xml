@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Outer Chocolate Wafer -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M12,12 h40 v12 h-40 z"/>
+    <!-- Ice Cream Filling -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M14,24 h36 v16 h-36 z"/>
+    <!-- Bottom Chocolate Wafer -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M12,40 h40 v12 h-40 z"/>
+    <!-- Wafer Dots Top -->
+    <path android:fillColor="#5D4037" android:pathData="M18,16 h3 v4 h-3 z M28,16 h3 v4 h-3 z M38,16 h3 v4 h-3 z M48,16 h3 v4 h-3 z"/>
+    <!-- Wafer Dots Bottom -->
+    <path android:fillColor="#5D4037" android:pathData="M18,44 h3 v4 h-3 z M28,44 h3 v4 h-3 z M38,44 h3 v4 h-3 z M48,44 h3 v4 h-3 z"/>
+</vector>

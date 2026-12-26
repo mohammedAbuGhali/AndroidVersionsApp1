@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Android Versions</string>
+    <string name="sort_button">Sort</string>
+    <string name="sort_code_name">Sort A-Z</string>
+    <string name="sort_version">Sort by Version</string>
+    <string name="selected_toast">You selected: %1$s (%2$s)</string>
+    <string name="logo_desc">Android Version Logo</string>
+    <string name="title_android_versions">Android Version Releases</string>
+</resources>

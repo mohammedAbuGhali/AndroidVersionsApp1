@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Stick -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M30,36 h4 v24 h-4 z"/>
+    <!-- Lollipop Circle Outer -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M32,6 C18.745,6 8,16.745 8,30 C8,43.255 18.745,54 32,54 C45.255,54 56,43.255 56,30 C56,16.745 45.255,6 32,6 Z"/>
+    <!-- Swirl Section Red -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M32,6 C24,6 18,12 18,20 C18,30 32,30 32,40 C32,48 42,48 48,42 C54,34 56,20 44,10 Z"/>
+    <!-- Swirl Section Yellow -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M32,18 C26,18 24,24 28,28 C34,34 40,24 38,20 C36,18 34,18 32,18 Z"/>
+</vector>

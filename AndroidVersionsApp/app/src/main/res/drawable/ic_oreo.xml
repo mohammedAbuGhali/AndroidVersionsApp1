@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Top Cookie Outer -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M32,6 C18.745,6 8,16.745 8,30 C8,43.255 18.745,54 32,54 C45.255,54 56,43.255 56,30 C56,16.745 45.255,6 32,6 Z"/>
+    <!-- Cream Middle Ring visible at edge -->
+    <path
+        android:fillColor="#FAFAFA"
+        android:pathData="M32,12 C22,12 14,20 14,30 C14,40 22,48 32,48 C42,48 50,40 50,30 C50,20 42,12 32,12 Z"/>
+    <!-- Inner Cookie Pattern -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M32,16 C24.268,16 18,22.268 18,30 C18,37.732 24.268,44 32,44 C39.732,44 46,37.732 46,30 C46,22.268 39.732,16 32,16 Z"/>
+    <!-- Center Emblem -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M24,28 h16 v4 h-16 z M26,24 h12 v2 h-12 z M26,34 h12 v2 h-12 z"/>
+</vector>

@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Honeycomb Grid (Cyan Blue Android 3.0 Theme) -->
+    <path
+        android:fillColor="#00BCD4"
+        android:pathData="M32,4 L50,14 L50,34 L32,44 L14,34 L14,14 Z"/>
+    <path
+        android:fillColor="#00838F"
+        android:pathData="M32,10 L44,17 L44,31 L32,38 L20,31 L20,17 Z"/>
+    <!-- Center Glow Bee/Hex -->
+    <path
+        android:fillColor="#80DEEA"
+        android:pathData="M32,16 L39,20 L39,28 L32,32 L25,28 L25,20 Z"/>
+    <!-- Bottom Accent -->
+    <path
+        android:fillColor="#00ACC1"
+        android:pathData="M32,48 L46,56 L18,56 Z"/>
+</vector>

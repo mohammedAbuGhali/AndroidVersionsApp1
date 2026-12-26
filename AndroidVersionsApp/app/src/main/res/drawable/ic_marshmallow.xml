@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Marshmallow Body -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M16,14 C16,10 24,8 32,8 C40,8 48,10 48,14 L48,46 C48,50 40,52 32,52 C24,52 16,50 16,46 Z"/>
+    <!-- Marshmallow Top Cap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,14 C16,10 24,8 32,8 C40,8 48,10 48,14 C48,18 40,20 32,20 C24,20 16,18 16,14 Z"/>
+    <!-- Stick Through Marshmallow -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M30,52 h4 v10 h-4 z M30,2 h4 v6 h-4 z"/>
+    <!-- Eyes -->
+    <path android:fillColor="#424242" android:pathData="M26,28 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#424242" android:pathData="M34,28 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <!-- Smile -->
+    <path android:fillColor="#424242" android:pathData="M28,34 C28,38 36,38 36,34 Z"/>
+</vector>

@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Gingerbread Body -->
+    <path
+        android:fillColor="#C87D32"
+        android:pathData="M32,8 C27,8 23,12 23,17 C23,20 25,22 27,24 C22,26 16,25 12,28 C10,29.5 11,33 13,33 C17,33 22,29 25,29 L25,40 L18,52 C16.5,54.5 19.5,57.5 22,56 L29,46 L35,46 L42,56 C44.5,57.5 47.5,54.5 46,52 L39,40 L39,29 C42,29 47,33 51,33 C53,33 54,29.5 52,28 C48,25 42,26 37,24 C39,22 41,20 41,17 C41,12 37,8 32,8 Z"/>
+    <!-- Eyes -->
+    <path android:fillColor="#FFFFFF" android:pathData="M28,14 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M32,14 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <!-- Buttons -->
+    <path android:fillColor="#E53935" android:pathData="M32,32 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+    <path android:fillColor="#43A047" android:pathData="M32,40 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+</vector>

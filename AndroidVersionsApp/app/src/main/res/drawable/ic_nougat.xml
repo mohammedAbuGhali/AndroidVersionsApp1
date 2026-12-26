@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Main Nougat Block -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M10,16 L54,16 C58,16 58,48 54,48 L10,48 C6,48 6,16 10,16 Z"/>
+    <!-- Top Coating / Layer -->
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M10,16 L54,16 C58,16 58,24 54,24 L10,24 C6,24 6,16 10,16 Z"/>
+    <!-- Nut Chunk 1 (Pistachio) -->
+    <path android:fillColor="#7CB342" android:pathData="M16,30 L24,28 L22,36 L14,34 Z"/>
+    <!-- Nut Chunk 2 (Almond) -->
+    <path android:fillColor="#D7CCC8" android:pathData="M32,32 L40,30 L42,38 L34,40 Z"/>
+    <!-- Nut Chunk 3 (Pistachio) -->
+    <path android:fillColor="#7CB342" android:pathData="M44,28 L50,32 L48,38 L42,34 Z"/>
+</vector>
